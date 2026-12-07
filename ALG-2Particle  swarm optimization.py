@@ -1,5 +1,4 @@
 import numpy as np
-
 print("Name: Yashavanth J Nayaka USN: 1BM25CS547")
 
 SHOPS = np.array([(2, 3), (8, 2), (5, 9), (9, 8)], dtype=float)

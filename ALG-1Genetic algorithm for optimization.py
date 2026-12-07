@@ -1,7 +1,6 @@
 import random
 
 print("Name: Yashavanth J Nayaka USN: 1BM25CS547")
-
 COST = 4
 CHROM_LENGTH = 5
 POP_SIZE = 20
